@@ -7,7 +7,7 @@ import { buttonVariants } from "@/components/ui/button";
 export const HeroArea = () => {
     return (
         <section aria-labelledby="hero-title" className="w-full">
-            <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-10">
+            <div className="mx-auto w-full max-w-7xl px-4 sm:px-14">
                 <div className="grid grid-cols-1 border-b border-[#DED6C9] py-8 sm:py-12 lg:grid-cols-12 lg:gap-x-12 lg:py-16">
                     <div className="flex flex-col items-start lg:col-span-5 lg:col-start-1 lg:row-start-1 lg:self-end">
                         <p className="font-sans text-[11px] font-semibold tracking-[0.16em] text-[#A63D2F] uppercase">Editor&apos;s Pick</p>
