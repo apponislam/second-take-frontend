@@ -1,0 +1,27 @@
+# Second Take
+
+> An editorial film discovery and review journal featuring curated cinema picks, multi-view catalog browsing, and scored reviews with category breakdowns.
+
+Second Take organizes films across list, grid, and slide views, with filtering by genre and release year, sorting by rating, release date, or title, and dedicated review pages with Story, Performances, and Visuals sub-scores.
+
+## Core Pages
+
+- [Home](https://second-take-frontend.vercel.app/): Featured Editor's Pick (The Quiet Harbor) and multi-view film discovery.
+- [Films Catalog](https://second-take-frontend.vercel.app/films): Full film archive with genre, year, and sort controls.
+- [List View](https://second-take-frontend.vercel.app/films?view=list): Compact row listing of films and ratings.
+- [Grid View](https://second-take-frontend.vercel.app/films?view=grid): Card grid with framed film stills and pagination.
+- [Slide View](https://second-take-frontend.vercel.app/films?view=slide): Auto-looping horizontal film reel.
+
+## Films & Reviews
+
+- [The Quiet Harbor](https://second-take-frontend.vercel.app/films/the-quiet-harbor): 2026 · Drama · 104 min · 4.5/5 — Returning home to a fading coastal town, a lighthouse keeper finds letters lost at sea.
+- [One Stop Away](https://second-take-frontend.vercel.app/films/one-stop-away): 2025 · Comedy · 96 min · 4.5/5 — Two lifelong neighbors miss the Tuesday coastal bus and turn a long wait into an afternoon of gentle confessions.
+- [Lanterns in the Rain](https://second-take-frontend.vercel.app/films/lanterns-in-the-rain): 2025 · Drama · 112 min · 4.5/5 — During a week of monsoon evenings, a restorer pieces together old family photographs in an alleyway studio.
+- [The Evening Ferry](https://second-take-frontend.vercel.app/films/the-evening-ferry): 2024 · Drama · 98 min · 3.5/5 — A deckhand working the last winter crossing between island ports helps a passenger deliver an overdue apology.
+- [Table for Two](https://second-take-frontend.vercel.app/films/table-for-two): 2023 · Comedy · 91 min · 3.5/5 — A daughter and her retired father meet every rainy Friday at the same harbor cafe to debate his unlikely new memoir.
+- [When Morning Comes](https://second-take-frontend.vercel.app/films/when-morning-comes): 2024 · Drama · 108 min · Unrated — Before dawn breaks over a quiet port town, a young musician walks empty cobblestone streets deciding whether to board the morning train.
+
+## Discovery & Indexing
+
+- [XML Sitemap](https://second-take-frontend.vercel.app/sitemap.xml): Complete list of indexable routes and film pages.
+- [Robots Policy](https://second-take-frontend.vercel.app/robots.txt): Crawler access rules.
