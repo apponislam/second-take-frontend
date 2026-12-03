@@ -32,7 +32,7 @@ export const HeroArea = () => {
                     <div className="flex flex-col items-start lg:col-span-5 lg:col-start-1 lg:row-start-2 lg:self-start">
                         <p className="max-w-[38ch] font-sans text-[15px] leading-[1.6] text-[#5C554D] sm:text-[16px] lg:mt-4">Returning home to a fading coastal town, a lighthouse keeper finds letters lost at sea.</p>
 
-                        <Link href="/films/the-quiet-harbor" className={cn(buttonVariants({ variant: "default" }), "mt-6 h-auto w-full justify-center rounded-[6px] bg-[#A63D2F] px-6 py-3.5 font-sans text-[14px] font-medium text-white shadow-none transition-colors duration-200 hover:bg-[#8E3226] lg:mt-7 lg:w-auto lg:py-3 lg:text-[13px]")}>
+                        <Link href="/films/the-quiet-harbor" className={cn(buttonVariants({ variant: "default" }), "mt-6 h-auto w-full justify-center rounded-sm bg-[#A63D2F] px-6 py-3.5 font-sans text-[14px] font-medium text-white shadow-none transition-colors duration-200 hover:bg-[#8E3226] lg:mt-7 lg:w-auto lg:py-3 lg:text-[13px]")}>
                             Read reviews
                         </Link>
                     </div>

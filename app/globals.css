@@ -137,3 +137,15 @@ body {
     cursor: pointer;
     }
 }
+
+@property --star-fill {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #A63D2F;
+}
+
+@property --star-empty {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #D8D0C5;
+}

@@ -53,27 +53,27 @@ export const FilmCarousel = ({ films }: { films: Film[] }) => {
     return (
         <div className="relative mt-6 border-t border-b border-[#DED6C9] pt-7 pb-8" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
             <div className="relative flex items-center">
-                <button type="button" aria-label="Previous film" onClick={() => moveSlide(-1)} className="hidden size-9 items-center justify-center rounded-lg border border-[#DED6C9] bg-[#FAF8F4] text-foreground transition-colors hover:border-[#C9BEB0] sm:absolute sm:-left-12 sm:flex">
+                <button type="button" aria-label="Previous film" onClick={() => moveSlide(-1)} className="hidden size-9 items-center justify-center rounded-sm border border-[#DED6C9] bg-[#FAF8F4] text-foreground transition-colors hover:border-[#C9BEB0] sm:absolute sm:-left-12 sm:flex">
                     <ChevronLeft className="size-4" />
                 </button>
 
                 <div className="w-full overflow-hidden">
                     <div
                         onTransitionEnd={handleTrackTransitionEnd}
-                        className={`flex [--slide-step:100%] sm:[--slide-step:50%] lg:[--slide-step:37.5%] ${isAnimating ? "transition-transform duration-500 ease-out motion-reduce:transition-none" : "transition-none"}`}
+                        className={`flex [--slide-step:78%] sm:[--slide-step:50%] lg:[--slide-step:37.5%] ${isAnimating ? "transition-transform duration-500 ease-out motion-reduce:transition-none" : "transition-none"}`}
                         style={{
                             transform: `translateX(calc(-${trackIndex} * var(--slide-step)))`,
                         }}
                     >
                         {extendedSlides.map((film, idx) => (
-                            <div key={`${film.id}-copy-${idx}`} className="w-full shrink-0 pr-5 sm:w-1/2 lg:w-[37.5%]">
+                            <div key={`${film.id}-copy-${idx}`} className="w-[78%] shrink-0 pr-4 sm:w-1/2 sm:pr-5 lg:w-[37.5%]">
                                 <FilmCard film={film} />
                             </div>
                         ))}
                     </div>
                 </div>
 
-                <button type="button" aria-label="Next film" onClick={() => moveSlide(1)} className="hidden size-9 items-center justify-center rounded-lg border border-[#DED6C9] bg-[#FAF8F4] text-foreground transition-colors hover:border-[#C9BEB0] sm:absolute sm:-right-12 sm:flex">
+                <button type="button" aria-label="Next film" onClick={() => moveSlide(1)} className="hidden size-9 items-center justify-center rounded-sm border border-[#DED6C9] bg-[#FAF8F4] text-foreground transition-colors hover:border-[#C9BEB0] sm:absolute sm:-right-12 sm:flex">
                     <ChevronRight className="size-4" />
                 </button>
             </div>
@@ -98,10 +98,10 @@ export const FilmCarousel = ({ films }: { films: Film[] }) => {
                 </div>
 
                 <div className="flex items-center gap-2 sm:hidden">
-                    <button type="button" aria-label="Previous film" onClick={() => moveSlide(-1)} className="flex size-8 items-center justify-center rounded-lg border border-[#DED6C9] bg-[#FAF8F4] text-foreground">
+                    <button type="button" aria-label="Previous film" onClick={() => moveSlide(-1)} className="flex size-8 items-center justify-center rounded-sm border border-[#DED6C9] bg-[#FAF8F4] text-foreground">
                         <ChevronLeft className="size-4" />
                     </button>
-                    <button type="button" aria-label="Next film" onClick={() => moveSlide(1)} className="flex size-8 items-center justify-center rounded-lg border border-[#DED6C9] bg-[#FAF8F4] text-foreground">
+                    <button type="button" aria-label="Next film" onClick={() => moveSlide(1)} className="flex size-8 items-center justify-center rounded-sm border border-[#DED6C9] bg-[#FAF8F4] text-foreground">
                         <ChevronRight className="size-4" />
                     </button>
                 </div>

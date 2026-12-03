@@ -81,15 +81,15 @@ export const DiscoverFilms = ({ defaultView = "list" }: { defaultView?: ViewMode
     return (
         <section aria-labelledby="discover-heading" className="w-full py-10 sm:py-12">
             <div className="mx-auto w-full max-w-7xl px-4 sm:px-14">
-                <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-                    <div>
+                <div className="grid grid-cols-[1fr_auto] items-center gap-x-3 gap-y-5 lg:flex lg:items-end lg:justify-between">
+                    <div className="col-start-1 row-start-1">
                         <h2 id="discover-heading" className="font-serif text-[32px] leading-tight font-normal text-foreground sm:text-[36px]">
                             Discover films
                         </h2>
                         {view === "slide" && <p className="mt-1 font-sans text-[13px] text-[#6B645C]">Auto-looping reel · Hover to pause</p>}
                     </div>
 
-                    <div className="flex flex-wrap items-end gap-3">
+                    <div className="col-span-2 row-start-2 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap sm:items-end lg:order-2 lg:ml-auto">
                         <SelectField
                             label="Genre"
                             value={genre}
@@ -103,7 +103,7 @@ export const DiscoverFilms = ({ defaultView = "list" }: { defaultView?: ViewMode
                             label="Release year"
                             value={year}
                             options={YEARS}
-                            minWidthClass="min-w-[120px]"
+                            minWidthClass="sm:min-w-[120px]"
                             onChange={(value) => {
                                 setYear(value);
                                 setPage(1);
@@ -113,20 +113,21 @@ export const DiscoverFilms = ({ defaultView = "list" }: { defaultView?: ViewMode
                             label="Sort"
                             value={sortBy}
                             options={SORT_OPTIONS}
-                            minWidthClass="min-w-[140px]"
+                            minWidthClass="sm:min-w-[140px]"
+                            className="col-span-2 sm:col-span-1"
                             onChange={(value) => {
                                 setSortBy(value as SortOption);
                                 setPage(1);
                             }}
                         />
+                    </div>
 
-                        <div role="group" aria-label="Film view mode" className="flex h-9 items-center rounded-[6px] border border-[#DED6C9] bg-[#FAF8F4] p-0.5">
-                            {VIEW_BUTTONS.map(({ id, label, Icon }) => (
-                                <button key={id} type="button" aria-label={label} aria-pressed={view === id} onClick={() => setView(id)} className={`flex size-7.5 items-center justify-center rounded-lg transition-colors ${view === id ? "bg-[#A63D2F] text-white" : "text-[#6B645C] hover:text-foreground"}`}>
-                                    <Icon className="size-3.5" />
-                                </button>
-                            ))}
-                        </div>
+                    <div role="group" aria-label="Film view mode" className="col-start-2 row-start-1 flex h-9 items-center justify-self-end rounded-sm border border-[#DED6C9] bg-[#FAF8F4] p-0.5 lg:order-3">
+                        {VIEW_BUTTONS.map(({ id, label, Icon }) => (
+                            <button key={id} type="button" aria-label={label} aria-pressed={view === id} onClick={() => setView(id)} className={`flex size-7.5 items-center justify-center rounded-sm transition-colors ${view === id ? "bg-[#A63D2F] text-white" : "text-[#6B645C] hover:text-foreground"}`}>
+                                <Icon className="size-3.5" />
+                            </button>
+                        ))}
                     </div>
                 </div>
 

@@ -17,7 +17,7 @@ export const StarRating = ({
   return (
     <div
       className={cn(
-        "flex items-center gap-1 [--star-empty:#D8D0C5] [--star-fill:#A63D2F]",
+        "flex items-center gap-1 transition-[--star-fill,--star-empty] duration-300 ease-out [--star-empty:#D8D0C5] [--star-fill:#A63D2F] motion-reduce:transition-none",
         className
       )}
       role="img"
@@ -50,7 +50,7 @@ export const StarRating = ({
             )}
             <path
               d={STAR_PATH}
-              className="transition-colors duration-200"
+              className="transition-[fill] duration-300 ease-out motion-reduce:transition-none"
               fill={
                 fillAmount >= 1
                   ? "var(--star-fill)"
