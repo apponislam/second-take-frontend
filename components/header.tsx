@@ -8,7 +8,12 @@ export function Header() {
 
     useEffect(() => {
         const handleScroll = () => {
-            setIsScrolled(window.scrollY > 12);
+            const y = window.scrollY;
+            setIsScrolled((prev) => {
+                if (y > 40) return true;
+                if (y < 10) return false;
+                return prev;
+            });
         };
 
         handleScroll();
@@ -17,7 +22,7 @@ export function Header() {
     }, []);
 
     return (
-        <header className={`sticky top-0 z-50 w-full border-b border-[#C9BEB0] transition-[background-color,box-shadow,backdrop-filter] duration-300 ease-out motion-reduce:transition-none ${isScrolled ? "bg-background/80 shadow-[0_6px_24px_-16px_rgba(0,0,0,0.18)] backdrop-blur-md" : "bg-background/95"}`}>
+        <header className={`sticky top-0 z-50 w-full border-b border-[#C9BEB0] transition-[background-color,box-shadow] duration-300 ease-out motion-reduce:transition-none ${isScrolled ? "bg-background/85 shadow-[0_6px_24px_-16px_rgba(0,0,0,0.18)] backdrop-blur-md" : "bg-background"}`}>
             <div className={`mx-auto flex w-full max-w-7xl items-center justify-between gap-4 px-4 transition-[height] duration-300 ease-out sm:px-14 motion-reduce:transition-none ${isScrolled ? "h-14 sm:h-14.5" : "h-16 sm:h-18.5"}`}>
                 <Link href="/" className={`origin-left font-serif text-[26px] leading-none font-normal tracking-[-0.01em] whitespace-nowrap transition-[transform,opacity] duration-300 ease-out hover:opacity-80 motion-reduce:transition-none motion-reduce:transform-none ${isScrolled ? "scale-[0.94]" : "scale-100"}`}>
                     Second Take

@@ -4,7 +4,7 @@ import { buttonVariants } from "@/components/ui/button";
 
 const NotFound = () => {
     return (
-        <section className="flex flex-1 items-center justify-center px-4 py-20 sm:px-14">
+        <section data-not-found className="flex min-h-dvh flex-1 items-center justify-center px-4 py-12 sm:px-14">
             <div className="mx-auto flex w-full max-w-xl flex-col items-center border border-[#DED6C9] bg-[#FAF8F4] px-6 py-12 text-center sm:px-10 sm:py-16">
                 <p className="font-sans text-[11px] font-semibold tracking-[0.16em] text-[#A63D2F] uppercase">404 · Page Not Found</p>
 

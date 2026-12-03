@@ -149,3 +149,7 @@ body {
   inherits: true;
   initial-value: #D8D0C5;
 }
+
+body:has([data-not-found]) > header {
+  display: none;
+}

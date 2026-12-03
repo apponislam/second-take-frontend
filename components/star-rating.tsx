@@ -7,9 +7,11 @@ const STAR_PATH =
 export const StarRating = ({
   rating,
   className,
+  starClassName = "size-3.5",
 }: {
   rating: number;
   className?: string;
+  starClassName?: string;
 }) => {
   const baseId = useId();
   const clampedRating = Math.max(0, Math.min(5, rating));
@@ -31,7 +33,7 @@ export const StarRating = ({
           <svg
             key={index}
             viewBox="0 0 24 24"
-            className="size-3.5 shrink-0"
+            className={cn("shrink-0", starClassName)}
             aria-hidden="true"
           >
             {fillAmount > 0 && fillAmount < 1 && (
