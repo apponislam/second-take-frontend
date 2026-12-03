@@ -1,6 +1,16 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { cn } from "cn";
 import { buttonVariants } from "@/components/ui/button";
+
+export const metadata: Metadata = {
+    title: "404 · Page Not Found",
+    description: "The page or film you're looking for isn't in the Second Take archive.",
+    robots: {
+        index: false,
+        follow: false,
+    },
+};
 
 const NotFound = () => {
     return (
